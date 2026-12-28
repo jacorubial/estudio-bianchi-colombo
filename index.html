@@ -68,7 +68,7 @@ header .btn{flex:none}
 .tt{display:flex;align-items:center;justify-content:space-between;gap:32px}.tt img{width:clamp(200px,24vw,300px);flex:none}
 @media(max-width:999px){.tt{flex-direction:column;align-items:flex-start}.tt img{align-self:center;width:min(270px,70vw)}}
 .hero figure{overflow:hidden}
-#pv{position:absolute;right:16px;bottom:16px;min-height:44px;padding:8px 18px;border:0;border-radius:99px;background:#2e1515cc;color:#fff;font:600 14px Montserrat,Arial,sans-serif;cursor:pointer}
+
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
 .gal>*{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;display:block;background:var(--rose)}
 @media(max-width:999px){.gal{grid-template-columns:1fr 1fr;gap:12px}.gal>*{border-radius:16px}.hero figure{height:min(125vw,640px)}}
@@ -90,7 +90,7 @@ header .btn{flex:none}
 .hero figure{margin:0;overflow:visible;background:none;display:grid;grid-template-columns:1.32fr 1fr;gap:20px;height:clamp(560px,calc(100vh - 84px),780px);min-height:0;padding-block:44px 0}
 .hero figure video,.hero figure .gif{position:static;height:100%;min-height:0;border-radius:24px 24px 0 0}
 .hero figure .h2v{height:78%;align-self:start;border-radius:24px}
-#pv{right:0;bottom:44px;background:none;border:2px solid #ffffff80}#pv:hover{background:#ffffff22}
+
 .areas{grid-template-columns:repeat(3,1fr);gap:20px}
 .areas a{border:0;background:var(--rose);border-radius:24px;padding:34px 32px 32px;min-height:270px;transition:background .25s,color .25s,transform .25s}
 .areas h3{font-size:25px;line-height:1.18;margin-bottom:14px}.areas p{font-size:18px}
@@ -114,7 +114,7 @@ header .btn{flex:none}
 <main>
 <section class="hero" id="inicio"><div class="w"><div><h1>Abogados en Luján</h1><p>Daños, laboral, familia, sucesiones, civil y comercial, y consumidor. Consultas presenciales o virtuales, con cita previa.</p>
 <div class="row"><a class="btn" href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">Agendá tu cita</a><a class="btn o" href="#areas">Ver áreas</a></div></div>
-<figure><video src="assets/recorrido.mp4" poster="assets/recorrido.jpg" autoplay muted loop playsinline preload="auto" aria-label="Recorrido por la recepción del estudio"></video><video id="hv" class="h2v" muted loop playsinline preload="none" aria-label="Fachada del estudio"></video><button id="pv" type="button">Pausar videos</button></figure></div></section>
+<figure><video src="assets/recorrido.mp4" poster="assets/recorrido.jpg" autoplay muted loop playsinline preload="auto" aria-label="Recorrido por la recepción del estudio"></video><video id="hv" class="h2v" muted loop playsinline preload="none" aria-label="Fachada del estudio"></video></figure></div></section>
 <section class="sec" id="areas"><div class="w"><h2>Áreas de práctica</h2><div class="areas"><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Da%C3%B1os%20y%20Responsabilidad%20Civil." target="_blank" rel="noopener"><h3>Daños y Responsabilidad Civil</h3><p>Accidentes de tránsito, siniestros y daños y perjuicios. Te ayudamos en cómo proceder ante un siniestro.</p><span>Consultar por WhatsApp</span></a><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Derecho%20Laboral." target="_blank" rel="noopener"><h3>Derecho Laboral</h3><p>Juicios laborales, en representación de la parte actora o de la demandada: trabajadores y empleadores.</p><span>Consultar por WhatsApp</span></a><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Derecho%20de%20Familia." target="_blank" rel="noopener"><h3>Derecho de Familia</h3><p>Divorcio, división de bienes, adopciones, alimentos, régimen comunicacional y autorizaciones.</p><span>Consultar por WhatsApp</span></a><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Derecho%20Sucesorio." target="_blank" rel="noopener"><h3>Derecho Sucesorio</h3><p>Te acompañamos en toda la sucesión, desde la declaratoria de herederos hasta la inscripción y partición de los bienes.</p><span>Consultar por WhatsApp</span></a><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Derecho%20Civil%20y%20Comercial." target="_blank" rel="noopener"><h3>Derecho Civil y Comercial</h3><p>Ejecuciones y contratos para emprendedores: una correcta redacción y firma protege tu emprendimiento.</p><span>Consultar por WhatsApp</span></a><a href="https://wa.me/5492323443961?text=Hola%2C%20quiero%20hacer%20una%20consulta%20de%20Derecho%20del%20Consumidor." target="_blank" rel="noopener"><h3>Derecho del Consumidor</h3><p>Reclamos, mediaciones y denuncias.</p><span>Consultar por WhatsApp</span></a></div></div></section>
 <section class="sec team" id="equipo"><div class="w"><div class="tt"><div><h2>Quiénes somos</h2><p class="lead">Somos un estudio jurídico de Luján. Ambos profesionales trabajan en daños y siniestros, responsabilidad civil, laboral, familia, sucesiones, ejecuciones, civil y comercial, y consumidor.</p></div><img src="assets/logo-grande.webp" alt="Logo del estudio: la Justicia con la balanza y la espada"></div><div class="g"><div><h3>Dra. Ana Clara Politti</h3><p>Abogada</p></div><div><h3>Dr. Martín Bianchi Colombo</h3><p>Abogado</p></div></div></div></section>
 <section class="sec apo cit" id="apostilla"><div class="w two"><div><h2>Legalizaciones y Apostilla de La Haya</h2><p class="lead">Realizamos la gestoría de la Apostilla de La Haya para que tus documentos sean válidos en el exterior: visas, residencia o reválida de tu título.</p><p class="ges"><strong>Valentina Bianchi</strong>Gestora, a cargo de las legalizaciones y apostillas</p><svg viewBox="0 0 720 430" role="img" aria-label="Documento con sello de apostilla y un avión"><path fill="#772d2c" d="M0 0h720v430H0z"/><path d="M400 0h320v430H250z" fill="#823635"/>
@@ -135,13 +135,12 @@ header .btn{flex:none}
 const $=i=>document.getElementById(i);
 $('hv').poster=$('fv').poster;$('hv').src=$('fv').src;
 // Los videos arrancan solos; si el teléfono bloquea el video, se reemplaza por una imagen animada.
-const vs=new Set(document.querySelectorAll('video')),gifs=[],seen=new Set();let on=true;
+const vs=new Set(document.querySelectorAll('video')),seen=new Set();
 const gif=v=>{if(!vs.delete(v))return;seen.delete(v);io.unobserve(v);const i=new Image(),still=v.poster;i.className='gif '+v.className;i.id=v.id;i.alt=v.getAttribute('aria-label');
-i.dataset.still=still;i.dataset.anim=still.replace('.jpg','.webp');i.src=on?i.dataset.anim:still;gifs.push(i);v.pause();v.replaceWith(i)};
+i.src=still.replace('.jpg','.webp');v.pause();v.replaceWith(i)};
 const go=v=>{v.muted=v.defaultMuted=true;v.play().catch(e=>{if(e.name==='NotAllowedError'||e.name==='NotSupportedError')gif(v)})};
-const sync=()=>{vs.forEach(v=>{if(on&&seen.has(v)){if(v.paused)go(v)}else v.pause()});gifs.forEach(i=>i.src=on?i.dataset.anim:i.dataset.still);$('pv').textContent=on?'Pausar videos':'Reproducir videos'};
+const sync=()=>{vs.forEach(v=>{if(seen.has(v)){if(v.paused)go(v)}else v.pause()});};
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));sync()},{threshold:.05});vs.forEach(v=>io.observe(v));
-$('pv').onclick=()=>{on=!on;sync()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});addEventListener('pageshow',sync);
 document.querySelectorAll('[data-t]').forEach(a=>a.onclick=()=>{$('m').value=a.dataset.t});
 $('menu').onclick=e=>{if(e.target.closest('a'))$('menu').open=false};
